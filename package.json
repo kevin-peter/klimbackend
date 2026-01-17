@@ -10,8 +10,8 @@
     "dev": "webpack --mode development --watch"
   },
   "dependencies": {
-    "argon2": "^0.28.7",
-    "bcrypt": "^5.1.0",
+    "argon2": "^0.44.0",
+    "bcrypt": "^6.0.0",
     "common": "^0.2.5",
     "compression": "^1.7.4",
     "cookie-parser": "~1.4.4",
